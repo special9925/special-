@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sayoni ❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#000;
+      overflow-x:hidden;
+      color:white;
+    }
+
+    /* HERO */
+
+    .hero{
+      position:relative;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      overflow:hidden;
+    }
+
+    /* YOUR MINECRAFT IMAGE */
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.75)),
+      url("s7.jpg");
+
+      background-size:cover;
+      background-position:center;
+      filter:brightness(0.9);
+      transform:scale(1.03);
+    }
+
+    .overlay{
+      position:relative;
+      z-index:2;
+      padding:20px;
+      animation:fadeUp 2s ease;
+    }
+
+    .overlay h1{
+      font-size:6rem;
+      font-family:'Great Vibes',cursive;
+      color:#ff4d6d;
+      text-shadow:0 0 25px rgba(255,77,109,0.9);
+    }
+
+    .overlay p{
+      margin-top:20px;
+      font-size:1.4rem;
+      line-height:2;
+      max-width:900px;
+    }
+
+    .highlight{
+      color:#ffd166;
+      font-weight:600;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:35px;
+      padding:15px 45px;
+      border-radius:50px;
+      text-decoration:none;
+      background:linear-gradient(45deg,#ff4d6d,#ff758f);
+      color:white;
+      font-size:1.2rem;
+      transition:0.4s;
+      box-shadow:0 0 25px rgba(255,77,109,0.6);
+    }
+
+    .btn:hover{
+      transform:scale(1.1);
+      box-shadow:0 0 40px rgba(255,77,109,1);
+    }
+
+    /* LOVE SECTION */
+
+    .section{
+      padding:100px 10%;
+      text-align:center;
+      background:linear-gradient(to bottom,#000,#111);
+    }
+
+    .section h2{
+      font-size:4rem;
+      color:#ff4d6d;
+      font-family:'Great Vibes',cursive;
+      margin-bottom:30px;
+    }
+
+    .love-text{
+      max-width:1000px;
+      margin:auto;
+      font-size:1.2rem;
+      line-height:2;
+      color:#eee;
+    }
+
+    /* GALLERY */
+
+    .gallery{
+      margin-top:60px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:350px;
+      object-fit:cover;
+      border-radius:25px;
+      transition:0.5s;
+      border:3px solid rgba(255,255,255,0.15);
+      box-shadow:0 0 20px rgba(255,255,255,0.08);
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05) rotate(1deg);
+      box-shadow:0 0 40px rgba(255,77,109,0.8);
+    }
+
+    /* PROPOSAL SECTION */
+
+    .proposal{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:80px 20px;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.8)),
+      url("https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1920&auto=format&fit=crop");
+
+      background-size:cover;
+      background-position:center;
+    }
+
+    .proposal-box{
+      max-width:950px;
+      padding:60px;
+      border-radius:35px;
+      background:rgba(255,255,255,0.08);
+      backdrop-filter:blur(12px);
+      text-align:center;
+      box-shadow:0 0 50px rgba(255,77,109,0.3);
+      animation:glow 3s infinite alternate;
+    }
+
+    .proposal-box h2{
+      font-size:5rem;
+      color:#ff4d6d;
+      font-family:'Great Vibes',cursive;
+    }
+
+    .proposal-box p{
+      margin-top:25px;
+      line-height:2;
+      font-size:1.25rem;
+      color:#f5f5f5;
+    }
+
+    .final{
+      margin-top:35px;
+      font-size:2rem;
+      color:#ffd166;
+      font-weight:bold;
+    }
+
+    /* HEARTS */
+
+    .heart{
+      position:fixed;
+      top:-20px;
+      color:#ff4d6d;
+      animation:fall linear forwards;
+      z-index:999;
+    }
+
+    @keyframes fall{
+      to{
+        transform:translateY(110vh);
+        opacity:0;
+      }
+    }
+
+    @keyframes fadeUp{
+      from{
+        opacity:0;
+        transform:translateY(50px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @keyframes glow{
+      from{
+        box-shadow:0 0 20px rgba(255,77,109,0.2);
+      }
+
+      to{
+        box-shadow:0 0 60px rgba(255,77,109,0.8);
+      }
+    }
+
+    footer{
+      text-align:center;
+      padding:35px;
+      background:#0a0a0a;
+      color:#aaa;
+    }
+
+    /* MUSIC BUTTON */
+
+    .music-btn{
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      width:60px;
+      height:60px;
+      border:none;
+      border-radius:50%;
+      background:#ff4d6d;
+      color:white;
+      font-size:1.3rem;
+      cursor:pointer;
+      z-index:9999;
+      box-shadow:0 0 25px rgba(255,77,109,0.8);
+    }
+
+    @media(max-width:768px){
+
+      .overlay h1{
+        font-size:4rem;
+      }
+
+      .overlay p{
+        font-size:1rem;
+      }
+
+      .proposal-box{
+        padding:35px 25px;
+      }
+
+      .proposal-box h2{
+        font-size:3rem;
+      }
+
+      .proposal-box p{
+        font-size:1rem;
+      }
+
+      .section h2{
+        font-size:3rem;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="overlay">
+
+      <h1>Sayoni ❤️</h1>
+
+      <p>
+
+        We met in Minecraft...
+        but I never knew that one random moment
+        would become the best thing in my life.
+
+        <br><br>
+
+        <span class="highlight">
+          The day I saw you... I slowly started falling in love with you ❤️
+        </span>
+
+      </p>
+
+      <a href="#proposal" class="btn">
+        Read My Heart 💌
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- LOVE SECTION -->
+
+  <section class="section">
+
+    <h2>Everything About You</h2>
+
+    <p class="love-text">
+
+      Sayoni...
+
+      <br><br>
+
+      Your smile makes my whole day better.
+      Your meow meow thing always makes me laugh.
+      Even your small messages can instantly fix my mood.
+
+      <br><br>
+
+      I don't know how you do it...
+      but you somehow became my comfort,
+      my peace,
+      my favorite notification,
+      and the person I always want to talk to.
+
+      <br><br>
+
+      Meeting you in Minecraft was honestly the luckiest thing ever.
+      Out of all the people in the world...
+      somehow I found YOU.
+
+      <br><br>
+
+      If one day you become mine,
+      I promise to love you,
+      support you,
+      protect your smile,
+      and stay beside you till my last breath.
+
+      <br><br>
+
+      I want every future memory to have you in it ❤️
+
+    </p>
+
+    <!-- GALLERY -->
+
+    <div class="gallery">
+
+      <img src="sn.jpg">
+      <img src="sn1.jpg">
+      <img src="sn2.jpg">
+      <img src="sn3.jpg">
+      <img src="sn4.jpg">
+      <img src="sn5.jpg">
+
+    </div>
+
+  </section>
+
+  <!-- PROPOSAL -->
+
+  <section class="proposal" id="proposal">
+
+    <div class="proposal-box">
+
+      <h2>Will You Be Mine Forever? 💍</h2>
+
+      <p>
+
+        Sayoni...
+
+        <br><br>
+
+        We met in Minecraft,
+        but my feelings for you became real.
+
+        <br><br>
+
+        The day I saw you,
+        I started falling for you slowly.
+
+        <br><br>
+
+        Your smile makes me happy.
+        Your voice gives me peace.
+        Your cute meow meow things make my heart melt every single time.
+
+        <br><br>
+
+        I love talking to you.
+        I love thinking about you.
+        I love the way you exist in my life.
+
+        <br><br>
+
+        I want to stay beside you during every happy moment,
+        every sad day,
+        every random late-night conversation,
+        and every dream you want to achieve.
+
+        <br><br>
+
+        So today...
+        with all my heart,
+        I just want to ask one thing...
+
+      </p>
+
+      <div class="final">
+
+        Sayoni ❤️ <br><br>
+
+        Will You Be Mine Forever?
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    Made With Endless Love ❤️ For Sayoni
+  </footer>
+
+  <!-- MUSIC -->
+
+  <button class="music-btn" onclick="toggleMusic()">
+    🎵
+  </button>
+
+  <audio id="music" loop>
+    <source src="music.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- SCRIPT -->
+
+  <script>
+
+    // FLOATING HEARTS
+
+    function createHeart(){
+
+      const heart=document.createElement("div");
+
+      heart.classList.add("heart");
+
+      heart.innerHTML="❤️";
+
+      heart.style.left=Math.random()*window.innerWidth+"px";
+
+      heart.style.fontSize=(Math.random()*25+15)+"px";
+
+      heart.style.animationDuration=(Math.random()*3+3)+"s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(()=>{
+        heart.remove();
+      },6000);
+
+    }
+
+    setInterval(createHeart,250);
+
+    // MUSIC
+
+    const music=document.getElementById("music");
+
+    function toggleMusic(){
+
+      if(music.paused){
+        music.play();
+      }else{
+        music.pause();
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>
